@@ -9,3 +9,4 @@
 - Remove the `red-marianne` table color and the unused `checkbox-custom` and `radio-custom` mixins
 - Keep the page and modals clear of the WordPress admin bar when a DSFR modal opens
 - Space the search form from the results on mobile
+- Make the badge `has_icon` option optional

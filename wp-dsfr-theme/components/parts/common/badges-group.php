@@ -36,7 +36,7 @@ if ( empty( $args['badges'] ) ) {
 			$badge_classes[] = 'fr-badge--' . $fr_badge['size'];
 		}
 
-		if ( false === $fr_badge['has_icon'] ) {
+		if ( isset( $fr_badge['has_icon'] ) && false === $fr_badge['has_icon'] ) {
 			$badge_classes[] = 'fr-badge--no-icon';
 		}
 
