@@ -16,9 +16,9 @@ $message_id = $id_prefix . '-messages';
 		type="search"
 		name="s"
 		value="<?php echo esc_attr( get_query_var( 's' ) ); ?>">
-	<div class="fr-messages-group" id="<?php echo esc_attr( $message_id ); ?>" aria-live="assertive">
+	<div class="fr-messages-group" id="<?php echo esc_attr( $message_id ); ?>" aria-live="polite">
 	</div>
-	<button class="fr-btn" title="<?php esc_attr_e( 'Rechercher', 'wp-dsfr-theme' ); ?>">
+	<button class="fr-btn" type="submit" title="<?php esc_attr_e( 'Rechercher', 'wp-dsfr-theme' ); ?>">
 	<?php esc_html_e( 'Rechercher', 'wp-dsfr-theme' ); ?>
 	</button>
 </form>
