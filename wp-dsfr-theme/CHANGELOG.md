@@ -1,3 +1,11 @@
+# 2026.1.0
+- Upgrade DSFR to 1.15.4
+- Require the DSFR terms of use acceptance: `.dsfr.yml` file, `DSFR_ACCEPT_LICENSE` in release workflows
+- Footer category titles become h2, badges and tags in a group use span (DSFR 1.15 markup)
+- Fix badges group color and size
+- Add `arrow-right-down-circle-fill` and `arrow-right-up-circle-fill` icons
+- Inline sanitized SVG attachments from the Svg service
+
 # 5.1.1
 - Add missing <li> tag around links in tags-group.php
 
