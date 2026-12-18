@@ -42,7 +42,7 @@
   ],
   "license": "GPL-2.0",
   "dependencies": {
-    "@gouvfr/dsfr": "1.14.3",
+    "@gouvfr/dsfr": "1.15.4",
     "oneloop.js": "^5.0.2"
   },
   "devDependencies": {
