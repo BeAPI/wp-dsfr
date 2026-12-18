@@ -161,11 +161,11 @@ export default function Edit( { attributes, setAttributes, isSelected } ) {
 								? __(
 										'Cette URL est invalide et ne sera pas intégrée au bloc',
 										'wp-dsfr-blocks'
-								  )
+									)
 								: __(
 										"Une URL qui désigne la source du document ou du message cité. Cet attribut est prévu pour signaler l'information expliquant le contexte ou la référence de la citation",
 										'wp-dsfr-blocks'
-								  )
+									)
 						}
 					/>
 				</PanelBody>
