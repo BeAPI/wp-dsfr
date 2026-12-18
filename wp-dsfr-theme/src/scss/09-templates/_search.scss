@@ -15,6 +15,17 @@
         }
     }
 
+    // Stacked columns on mobile: space the search form from the results.
+    @include breakpoints(md, max) {
+        &__columns {
+            > div {
+                &:first-child {
+                    margin-bottom: 32px;
+                }
+            }
+        }
+    }
+
     @include breakpoints(md) {
         &__columns {
             display: flex;

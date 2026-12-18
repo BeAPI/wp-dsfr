@@ -8,3 +8,4 @@
 - Search form button type and live region aligned with DSFR 1.15, visible label on the search results page
 - Remove the `red-marianne` table color and the unused `checkbox-custom` and `radio-custom` mixins
 - Keep the page and modals clear of the WordPress admin bar when a DSFR modal opens
+- Space the search form from the results on mobile
