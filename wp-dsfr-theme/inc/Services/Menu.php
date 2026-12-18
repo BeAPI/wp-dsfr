@@ -47,7 +47,7 @@ class Menu implements Service {
 			'submenu_class'   => 'fr-footer__top-list',
 			'list_item_class' => [ 'fr-col-12 fr-col-sm-6 fr-col-md-3', '' ],
 			'link_class'      => [ 'fr-footer__top-cat', 'fr-footer__top-link' ],
-			'replace_link'    => [ '/<a href="(#|)" class="fr-footer__top-cat">(.*?)<\/a>/', '<h3 class="fr-footer__top-cat">$2</h3>' ],
+			'replace_link'    => [ '/<a href="(#|)" class="fr-footer__top-cat">(.*?)<\/a>/', '<h2 class="fr-footer__top-cat">$2</h2>' ],
 		],
 		// footer menu content
 		'fr-footer__content-list' => [
