@@ -10,3 +10,4 @@
 - Keep the page and modals clear of the WordPress admin bar when a DSFR modal opens
 - Space the search form from the results on mobile
 - Make the badge `has_icon` option optional
+- Require WordPress 6.2 and PHP 8.0, already needed by the HTML tag processor and the union types
