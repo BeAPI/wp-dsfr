@@ -1,0 +1,11 @@
+# Acceptation des modalités d'utilisation du DSFR (CGU)
+# https://www.systeme-de-design.gouv.fr/version-courante/fr/a-propos/conditions-generales-d-utilisation
+#
+# Depuis la version 1.15, `npm install` refuse d'installer @gouvfr/dsfr tant que
+# ces modalités ne sont pas acceptées. Après les avoir lues, remplacez 0 par la
+# version des CGU acceptée (1.0.1 pour DSFR 1.15.4). Si `npm install` affiche
+# [UPDATE-x->y], de nouvelles CGU sont parues : relisez-les et indiquez y.
+#
+# Ne commitez pas votre acceptation : chaque développeur accepte pour lui-même.
+# En intégration continue, définissez la variable d'environnement DSFR_ACCEPT_LICENSE=1.
+accept-license: 0

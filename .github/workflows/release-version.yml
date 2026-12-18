@@ -47,6 +47,9 @@ jobs:
         with:
           node-version-file: './wp-dsfr-theme/package.json'
       - run: cd ./wp-dsfr-theme/ && npm install && npm run build && cd ../
+        env:
+          # Accepte les modalités d'utilisation du DSFR, exigé par @gouvfr/dsfr depuis la 1.15 (voir wp-dsfr-theme/.dsfr.yml)
+          DSFR_ACCEPT_LICENSE: 1
 
       - id: commit-and-push
         name: "Commit and push new TAG"

@@ -20,7 +20,7 @@ get_header();
 	<div class="fr-container">
 		<div class="search__columns">
 			<div>
-				<?php echo get_search_form(); ?>
+				<?php get_search_form( [ 'labelled' => true ] ); ?>
 			</div>
 			<div>
 				<div class="grid grid--fr-card-search" data-grid-size="1">
