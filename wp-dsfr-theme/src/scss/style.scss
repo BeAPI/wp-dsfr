@@ -26,7 +26,6 @@ variables.$entry-file-name: "style";
  * == Utility classes that are not assigned to a specific component.
  */
 
-@use "04-utilities/wp-admin-bar";
 @use "04-utilities/seo";
 @use "04-utilities/palette";
 
@@ -106,4 +105,4 @@ variables.$entry-file-name: "style";
  * == Plugins or libraries custom styles.
  */
 
-// @use "10-vendor/...";
+@use "10-vendor/wp-admin-bar";

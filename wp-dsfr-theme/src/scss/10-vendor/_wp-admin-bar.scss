@@ -1,0 +1,27 @@
+@use "../02-tools/m-breakpoint" as *;
+
+#wpadminbar {
+    @include breakpoints(sm, max) {
+        overflow: scroll;
+    }
+}
+
+// The DSFR locks the scroll with a fixed body, which drops the margin added by the admin bar on html.
+// A padding keeps the content in place, and the admin bar too when it is absolute in body (mobile).
+:root[data-fr-scrolling] body.admin-bar {
+    padding-top: var(--wp-admin--admin-bar--height, 0px);
+}
+
+// Sticky admin bar: modals (header menu and search, display settings) open below it.
+@include breakpoints(s) {
+    .admin-bar .fr-modal {
+        top: var(--wp-admin--admin-bar--height, 0px);
+    }
+}
+
+// Admin bar scrolling with the page (mobile): it goes under the open modals.
+@include breakpoints(s, max) {
+    :root[data-fr-scrolling] #wpadminbar {
+        z-index: 0;
+    }
+}
