@@ -61,8 +61,8 @@ if ( empty( $args['tags'] ) ) {
 			the_text(
 				$fr_tag['label'],
 				[
-					'before' => '<li><p class="' . implode( ' ', array_map( 'sanitize_html_class', $tag_classes ) ) . '">',
-					'after'  => '</p></li>',
+					'before' => '<li><span class="' . implode( ' ', array_map( 'sanitize_html_class', $tag_classes ) ) . '">',
+					'after'  => '</span></li>',
 				]
 			);
 		}

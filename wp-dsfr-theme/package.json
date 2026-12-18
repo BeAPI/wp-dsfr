@@ -1,6 +1,6 @@
 {
   "name": "wp-dsfr-theme",
-  "version": "2026.0.0",
+  "version": "2026.1.0",
   "description": "DSFR theme for WordPress",
   "author": "Be API",
   "repository": {
@@ -42,7 +42,7 @@
   ],
   "license": "GPL-2.0",
   "dependencies": {
-    "@gouvfr/dsfr": "1.14.3",
+    "@gouvfr/dsfr": "1.15.4",
     "oneloop.js": "^5.0.2"
   },
   "devDependencies": {

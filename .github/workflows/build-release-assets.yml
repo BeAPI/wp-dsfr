@@ -43,6 +43,9 @@ jobs:
         with:
           node-version-file: './wp-dsfr-theme/package.json'
       - run: cd ./wp-dsfr-theme/ && npm install && npm run build && npm run plugin-zip && cd ../
+        env:
+          # Accepte les modalités d'utilisation du DSFR, exigé par @gouvfr/dsfr depuis la 1.15 (voir wp-dsfr-theme/.dsfr.yml)
+          DSFR_ACCEPT_LICENSE: 1
 
       - id: upload-wp-dsfr-blocks-asset
         name: "Upload WP DSFR Blocks archive to the release"
