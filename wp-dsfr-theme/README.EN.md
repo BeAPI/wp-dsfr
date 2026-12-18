@@ -42,6 +42,16 @@ Next, go to your theme folder.
 $ cd wp-content/themes/wp-dsfr-theme
 ```
 
+Accept the DSFR terms of use
+
+Since version 1.15, the `@gouvfr/dsfr` package refuses to install until its [terms of use](https://www.systeme-de-design.gouv.fr/version-courante/fr/a-propos/conditions-generales-d-utilisation) have been accepted. After reading them, replace `0` with the accepted terms version in the theme's `.dsfr.yml` file:
+
+```yaml
+accept-license: 1.0.1
+```
+
+Do not commit this change: each developer accepts the terms for themselves. If `npm install` reports `[UPDATE-x->y]`, new terms have been published: read them and set version `y`. In continuous integration, set the `DSFR_ACCEPT_LICENSE=1` environment variable instead.
+
 Install node modules
 
 ```bash

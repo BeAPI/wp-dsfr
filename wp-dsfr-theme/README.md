@@ -42,6 +42,16 @@ Se placer ensuite dans le dossier du thème
 $ cd wp-content/themes/wp-dsfr-theme
 ```
 
+Accepter les modalités d'utilisation du DSFR
+
+Depuis la version 1.15, le paquet `@gouvfr/dsfr` refuse de s'installer tant que ses [modalités d'utilisation](https://www.systeme-de-design.gouv.fr/version-courante/fr/a-propos/conditions-generales-d-utilisation) n'ont pas été acceptées. Après les avoir lues, remplacez `0` par la version des CGU acceptée dans le fichier `.dsfr.yml` du thème :
+
+```yaml
+accept-license: 1.0.1
+```
+
+Ne commitez pas cette modification : chaque développeur accepte les modalités pour lui-même. Si `npm install` affiche `[UPDATE-x->y]`, de nouvelles CGU sont parues : relisez-les et indiquez la version `y`. En intégration continue, définissez la variable d'environnement `DSFR_ACCEPT_LICENSE=1` à la place.
+
 Installation des modules node
 
 ```bash
